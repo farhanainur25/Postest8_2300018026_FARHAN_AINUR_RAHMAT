@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "20391462414",
+    "firebase_url": "https://dbpmob-ce9b0-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dbpmob-ce9b0",
+    "storage_bucket": "dbpmob-ce9b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20391462414:android:c06132cbf57d65211e1e5f",
+        "android_client_info": {
+          "package_name": "com.farhan.firebase_026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB3bc4a5x0yQT2zDbfWUptUaKf15UhahU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20391462414:android:79d4e7ac79842dc41e1e5f",
+        "android_client_info": {
+          "package_name": "com.farhanainur.a026_postest8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB3bc4a5x0yQT2zDbfWUptUaKf15UhahU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:20391462414:android:34ce27c41c0e351d1e1e5f",
+        "android_client_info": {
+          "package_name": "com.farhanainur.postest8_026"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCB3bc4a5x0yQT2zDbfWUptUaKf15UhahU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
